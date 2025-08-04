@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files
+models/
+*.pt
+*.pth
+
+# Dataset (if large/local)
+dataset/
+*.zip
+*.tar.gz
+
+# Logs and outputs
+*.log
+*.out
+*.DS_Store
+
+# System files
+Thumbs.db
+.DS_Store
+
+# VSCode config
+.vscode/
+
+# PyCharm config
+.idea/
+
+# Others
+*.bak
+*.tmp

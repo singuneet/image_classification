@@ -1,0 +1,7 @@
+path: dataset  
+train: train
+val: val
+
+nc: 2
+names: ['cat', 'dog']
+
